@@ -1,0 +1,16 @@
+@APBD_Kolokwium_HostAddress = http://localhost:5135
+
+GET {{APBD_Kolokwium_HostAddress}}/api/customers/1/purchases
+Accept: application/json
+
+###
+
+GET {{APBD_Kolokwium_HostAddress}}/api/customers/100/purchases
+Accept: application/json
+
+###
+
+GET {{APBD_Kolokwium_HostAddress}}/swagger
+Accept: text/html
+
+###
